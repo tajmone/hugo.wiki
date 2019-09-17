@@ -26,6 +26,8 @@ This is a public wiki open to contributions, maintained by [Tristano Ajmone].
 - [IFWiki » Hugo]
 - [IFWiki » Hugo Tutorials]
 - [IF Archive » Hugo]
+- [Awesome IF » Hugo]
+- [Awesome IF website » Hugo]
 
 ## Hugo Adventures
 
@@ -55,9 +57,11 @@ Links to dead websites, via the [Wayback Machine].
 [Hugo Interactive Fiction]: http://www.generalcoffee.com/hugo/gethugo.html "Visit the Hugo website"
 [Hugo website]: http://www.generalcoffee.com/hugo/gethugo.html "Visit the Hugo website"
 
+[Awesome IF » Hugo]: https://github.com/tajmone/awesome-interactive-fiction#hugo "View Hugo entry at the Awesome Interactive Fiction repository"
+[Awesome IF website » Hugo]: https://tajmone.github.io/awesome-interactive-fiction/#hugo "View Hugo entry at the Awesome Interactive Fiction website"
 [IF Archive » Hugo]: https://www.ifarchive.org/indexes/if-archive/programming/hugo/ "Visit the IF Archive section on Hugo"
-[IFWiki » Hugo]: http://ifwiki.org/index.php/Hugo "Go to the Hugo page on IFWiki"
 [IFWiki » Hugo Tutorials]: http://ifwiki.org/index.php/Category:Hugo_tutorials "Go to the Hugo tutorials category on IFWiki"
+[IFWiki » Hugo]: http://ifwiki.org/index.php/Hugo "Go to the Hugo page on IFWiki"
 
 <!-- Hugo games -->
 
