@@ -48,7 +48,15 @@ Links to dead websites, via the [Wayback Machine].
 
 ## Editor Syntaxes
 
+- [Hugo ConTEXT] — Syntax by Paul Lee (2010) for [ConTEXT], a freeware editor for Windows.
+- [Hugo EditPlus2] — Syntax by Ben Parrish (2002) for [EditPlus2], a commercial editor for Windows.
+- [Hugo Emerald] — Syntax by Jonathan Blask (2012) for the freeware [Emerald Editor], for Windows.
+- [Hugo Kate] — Syntax by Jonathan Blask (2012) for [Kate].
 - [Hugo mode] — Hugo mode for Emacs, by Christopher Tate (GPLv2).
+- [Hugo Npp] — Syntax by Jonathan Blask (2011) for [Notepad++], the open source editor for Windows.
+- [Hugo Source Edit] — Syntax by Jonathan Blask (2012) for [Source Edit], a freeware editor for Windows. 
+- [Hugo Textpad] — Syntax by Jonathan Blask (2012) for [Textpad], a commercial editor for Windows. 
+- [Hugo UltraEdit] — Syntax by Gunther Schmidl (2010) for [UltraEdit], a commercial cross platform editor. 
 - [Hugo Vim] — Hugo syntax file for Vim, by [Marc Simpson].
 
 ## Hugo Repositories
@@ -96,8 +104,27 @@ Links to dead websites, via the [Wayback Machine].
 
 <!-- Hugo editor syntaxes -->
 
+[Hugo ConTEXT]: http://www.ifarchive.org/if-archive/programming/editors/Hugo.chl "DIRECTL DOWNLOAD LINK, from the IF Archive"
+[Hugo EditPlus2]: http://www.ifarchive.org/if-archive/programming/editors/hugo.stx "DIRECTL DOWNLOAD LINK, from the IF Archive"
+[Hugo Emerald]: http://www.ifarchive.org/if-archive/programming/editors/hugo_emerald.zip "DIRECTL DOWNLOAD LINK, from the IF Archive"
+[Hugo Kate]: http://www.ifarchive.org/if-archive/programming/editors/hugo_kate.zip "DIRECTL DOWNLOAD LINK, from the IF Archive"
 [Hugo mode]: https://bitbucket.org/0branch/hugo-mode/ "Visit the Hugo mode repository on BitBucket"
+[Hugo Npp]: http://www.ifarchive.org/if-archive/programming/editors/hugo_notepad++.zip "DIRECTL DOWNLOAD LINK, from the IF Archive"
+[Hugo Source Edit]: http://www.ifarchive.org/if-archive/programming/editors/hugo_SE.zip "DIRECTL DOWNLOAD LINK, from the IF Archive"
+[Hugo Textpad]: http://www.ifarchive.org/if-archive/programming/editors/hugo_textpad.zip "DIRECTL DOWNLOAD LINK, from the IF Archive"
+[Hugo UltraEdit]: http://www.ifarchive.org/if-archive/programming/editors/hugo_wordfile.txt "DIRECTL DOWNLOAD LINK, from the IF Archive"
 [Hugo Vim]: https://bitbucket.org/0branch/hugo-vim/ "Visit the Hugo Vim repository on BitBucket"
+
+<!-- editors -->
+
+[ConTEXT]: http://www.contexteditor.org "Visit the website of the freeware editor ConTEXT"
+[EditPlus2]: https://www.editplus.com "Visit EditPlus website"
+[Emerald Editor]: http://www.emeraldeditor.com "Visit the website of the freeware Emerald Editor for Windows"
+[Kate]: https://kate-editor.org "Visit the website of Kate Editor"
+[Notepad++]: https://notepad-plus-plus.org "Visit Notepad++ website"
+[Source Edit]: http://www.sourcedit.com/prodinfo.asp?id=1 "Visit Source Edit website"
+[Textpad]: https://www.textpad.com/products/textpad/index.html "Visit Textpad website"
+[UltraEdit]: http://www.ultraedit.com "Visit UltraEdit website"
 
 <!-- people -->
 
