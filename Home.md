@@ -12,6 +12,7 @@ Created  by [Tristano Ajmone] on September 17, 2019.
 - [Useful Links](#useful-links)
     - [Hugo Adventures](#hugo-adventures)
     - [WWW Morgue](#www-morgue)
+    - [Editor Syntaxes](#editor-syntaxes)
     - [Hugo Repositories](#hugo-repositories)
 
 <!-- /MarkdownTOC -->
@@ -26,15 +27,17 @@ This is a public wiki open to contributions, maintained by [Tristano Ajmone].
 - [IFWiki » Hugo]
 - [IFWiki » Hugo Tutorials]
 - [IF Archive » Hugo]
+- [Not Dead Hugo] — an active blog with precious news on Hugo.
 - [Awesome IF » Hugo]
 - [Awesome IF website » Hugo]
 
 ## Hugo Adventures
 
-- [IFDB » Hugo] — all Hugo games on the Interactive Fiction Database.
+- [IFDB » Hugo] — see all Hugo games on the Interactive Fiction Database.
 - [IFDB » Kent Tessman] — Hugo games by the creator of Hugo.
-- [IF Archive » games » Hugo]
-- [IFWiki » Hugo Works]
+- [IF Archive » games » Hugo] — download Hugo games (compiled and/or sources).
+- [HugoJS] – a collection of Hugo games playable on-line, in the browser.
+- [IFWiki » Hugo Works] — detailed pages on many Hugo adventures.
 
 ## WWW Morgue
 
@@ -43,12 +46,17 @@ Links to dead websites, via the [Wayback Machine].
 - [Jolt Country]  (2018) — Unofficial Hugo discussion forum.
 - [Hugo by Example]  (2019) — a wiki on Hugo, by Royce Odle aka «Gerynar».
 
+## Editor Syntaxes
+
+- [Hugo mode] — Hugo mode for Emacs, by Christopher Tate (GPLv2).
+- [Hugo Vim] — Hugo syntax file for Vim, by [Marc Simpson].
+
 ## Hugo Repositories
 
 - [curiousdannii/hugo] — The upstream Hugo repository of this project, by [Dannii Willis].
 - [0branch/hugo-unix] — Fork of Bill Lash's original Unix port of Hugo, hosted on Bitbucket by [Marc Simpson].
 - [realnc/hugor] — Modern cross platform Hugo interpreter by [Nikos Chantziaras].
-
+- [roody_yogurt/hugo-code-lab] — A collection of Hugo libraries by [Jonathan Blask].
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS
@@ -57,14 +65,16 @@ Links to dead websites, via the [Wayback Machine].
 [Hugo Interactive Fiction]: http://www.generalcoffee.com/hugo/gethugo.html "Visit the Hugo website"
 [Hugo website]: http://www.generalcoffee.com/hugo/gethugo.html "Visit the Hugo website"
 
-[Awesome IF » Hugo]: https://github.com/tajmone/awesome-interactive-fiction#hugo "View Hugo entry at the Awesome Interactive Fiction repository"
 [Awesome IF website » Hugo]: https://tajmone.github.io/awesome-interactive-fiction/#hugo "View Hugo entry at the Awesome Interactive Fiction website"
+[Awesome IF » Hugo]: https://github.com/tajmone/awesome-interactive-fiction#hugo "View Hugo entry at the Awesome Interactive Fiction repository"
 [IF Archive » Hugo]: https://www.ifarchive.org/indexes/if-archive/programming/hugo/ "Visit the IF Archive section on Hugo"
 [IFWiki » Hugo Tutorials]: http://ifwiki.org/index.php/Category:Hugo_tutorials "Go to the Hugo tutorials category on IFWiki"
 [IFWiki » Hugo]: http://ifwiki.org/index.php/Hugo "Go to the Hugo page on IFWiki"
+[Not Dead Hugo]: http://notdeadhugo.blogspot.com/ "Visit the 'Not Dead Hugo' blog"
 
 <!-- Hugo games -->
 
+[HugoJS]: http://textadventures.online "Visit HugoJS and play Hugo adventures in your browser"
 [IF Archive » games » Hugo]: https://www.ifarchive.org/indexes/if-archive/games/hugo/ "Visit the IF Archive section on Hugo games"
 [IFDB » Hugo]: https://ifdb.tads.org/search?searchfor=system%3AHugo&searchgo=Search+Games&sortby=&pg=all "See the Hugo adventures catalogued on IFDB"
 [IFDB » Kent Tessman]: https://ifdb.tads.org/search?searchfor=author%3AKent+Tessman+system%3AHugo&searchgo=Search+Games&sortby=&pg=all "See on IFDB the Hugo adventures created by Kent Tessman"
@@ -82,12 +92,19 @@ Links to dead websites, via the [Wayback Machine].
 [0branch/hugo-unix]: https://bitbucket.org/0branch/hugo-unix/ "Visit Bill Lash's original Unix port of Hugo on Bitbucket, maintained by Marc Simpson"
 [curiousdannii/hugo]: https://github.com/curiousdannii/hugo "Visit the Hugo sources repository on GitHub, maintained by Dannii Willis"
 [realnc/hugor]: https://github.com/realnc/hugor "Visit the Hugor repository on GitHub"
+[roody_yogurt/hugo-code-lab]: https://bitbucket.org/roody_yogurt/hugo-code-lab/src/master/ "Visit the Hugo Code Lab on Bitbucket, by Jonathan Blask"
+
+<!-- Hugo editor syntaxes -->
+
+[Hugo mode]: https://bitbucket.org/0branch/hugo-mode/ "Visit the Hugo mode repository on BitBucket"
+[Hugo Vim]: https://bitbucket.org/0branch/hugo-vim/ "Visit the Hugo Vim repository on BitBucket"
 
 <!-- people -->
 
 [Dannii Willis]: https://github.com/curiousdannii "View Dannii Willis's GitHub profile"
-[Marc Simpson]: https://bitbucket.org/%7B1d52b5a2-584c-41cb-8ee9-87065ab30fda%7D/ "View Marc Simpson's Bitbucket profile"
+[Marc Simpson]: https://github.com/0branch "View Marc Simpson's GitHub profile"
 [Nikos Chantziaras]: https://github.com/realnc "View Nikos Chantziaras's GitHub profile"
 [Tristano Ajmone]: https://github.com/tajmone "View Tristano Ajmone's GitHub profile"
+[Jonathan Blask]: https://bitbucket.org/%7B5a817772-5f60-4e33-bfa3-d0b23a37e9c9%7D/ "View Jonathan Blask's Bitbucket profile"
 
 <!-- EOF -->
