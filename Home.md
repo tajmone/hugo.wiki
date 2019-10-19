@@ -28,6 +28,7 @@ This is a public wiki open to contributions, maintained by [Tristano Ajmone].
 - [IFWiki » Hugo Tutorials]
 - [IF Archive » Hugo]
     + _[The Hugo Book]_ (PDF) — for Hugo v3.1, by Kent Tessman, 2004.
+    + [Hugo Library][IF Archive » Hugo Lib] — v3.1.03.1.
 - _[The Hugo Book][Hugo Book ADoc]_ (AsciiDoc/HTML) — AsciiDoc port of _[The Hugo Book]_  (WIP).
 - [Hugo Library] — v3.1.03.2, on GitHub.
 - [Not Dead Hugo] — an active blog with precious news on Hugo.
@@ -87,6 +88,7 @@ Links to dead websites, via the [Wayback Machine].
 [Awesome IF website » Hugo]: https://tajmone.github.io/awesome-interactive-fiction/#hugo "View Hugo entry at the Awesome Interactive Fiction website"
 [Awesome IF » Hugo]: https://github.com/tajmone/awesome-interactive-fiction#hugo "View Hugo entry at the Awesome Interactive Fiction repository"
 [IF Archive » Hugo]: https://www.ifarchive.org/indexes/if-archive/programming/hugo/ "Visit the IF Archive section on Hugo"
+[IF Archive » Hugo Lib]: https://www.ifarchive.org/indexes/if-archive/programming/hugo/library/ "Visit the IF Archive section on the Hugo Library"
 [IFWiki » Hugo Tutorials]: http://ifwiki.org/index.php/Category:Hugo_tutorials "Go to the Hugo tutorials category on IFWiki"
 [IFWiki » Hugo]: http://ifwiki.org/index.php/Hugo "Go to the Hugo page on IFWiki"
 [Not Dead Hugo]: http://notdeadhugo.blogspot.com/ "Visit the 'Not Dead Hugo' blog"
