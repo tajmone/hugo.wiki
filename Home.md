@@ -28,6 +28,8 @@ This is a public wiki open to contributions, maintained by [Tristano Ajmone].
 - [IFWiki » Hugo Tutorials]
 - [IF Archive » Hugo]
     + _[The Hugo Book]_ (PDF) — for Hugo v3.1, by Kent Tessman, 2004.
+- _[The Hugo Book][Hugo Book ADoc]_ (AsciiDoc/HTML) — AsciiDoc port of _[The Hugo Book]_  (WIP).
+- [Hugo Library] — v3.1.03.2, on GitHub.
 - [Not Dead Hugo] — an active blog with precious news on Hugo.
 - [Awesome IF » Hugo]
 - [Awesome IF website » Hugo]
@@ -59,13 +61,16 @@ Links to dead websites, via the [Wayback Machine].
 - [Hugo Textpad] — Syntax by Jonathan Blask (2012) for [Textpad], a commercial editor for Windows. 
 - [Hugo UltraEdit] — Syntax by Gunther Schmidl (2010) for [UltraEdit], a commercial cross platform editor. 
 - [Hugo Vim] — Hugo syntax file for Vim, by [Marc Simpson].
+- [Sublime Hugo IF] — Hugo syntax for [Sublime Text 3], by [Tristano Ajmone]. Working Alpha.
 
 ## Hugo Repositories
 
-- [curiousdannii/hugo] — The upstream Hugo repository of this project, by [Dannii Willis].
 - [0branch/hugo-unix] — Fork of Bill Lash's original Unix port of Hugo, hosted on Bitbucket by [Marc Simpson].
+- [curiousdannii/hugo] — The upstream Hugo repository of this project, by [Dannii Willis].
 - [realnc/hugor] — Modern cross platform Hugo interpreter by [Nikos Chantziaras].
 - [roody_yogurt/hugo-code-lab] — A collection of Hugo libraries by [Jonathan Blask].
+- [tajmone/hugo-book] — AsciiDoc reprint of [Kent Tessman]’s _[The Hugo Book]_, ported by [Tristano Ajmone] (WIP).
+- [tajmone/hugo-library] — Hugo Library v3.1.03.2.
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS
@@ -86,6 +91,8 @@ Links to dead websites, via the [Wayback Machine].
 [IFWiki » Hugo]: http://ifwiki.org/index.php/Hugo "Go to the Hugo page on IFWiki"
 [Not Dead Hugo]: http://notdeadhugo.blogspot.com/ "Visit the 'Not Dead Hugo' blog"
 [The Hugo Book]: http://www.ifarchive.org/if-archive/programming/hugo/manuals/hugo_book.pdf "Download 'The Hugo Book' (PDF) for Hugo v3.1"
+[Hugo Book ADoc]: https://github.com/tajmone/hugo-book "Visit the Hugo Book repository on GitHub, maintained by Tristano Ajmone"
+[Hugo Library]: https://github.com/tajmone/hugo-library "Visit the Hugo Library repository on GitHub, maintained by Tristano Ajmone"
 
 <!-- Hugo games -->
 
@@ -108,6 +115,8 @@ Links to dead websites, via the [Wayback Machine].
 [curiousdannii/hugo]: https://github.com/curiousdannii/hugo "Visit the Hugo sources repository on GitHub, maintained by Dannii Willis"
 [realnc/hugor]: https://github.com/realnc/hugor "Visit the Hugor repository on GitHub"
 [roody_yogurt/hugo-code-lab]: https://bitbucket.org/roody_yogurt/hugo-code-lab/src/master/ "Visit the Hugo Code Lab on Bitbucket, by Jonathan Blask"
+[tajmone/hugo-book]: https://github.com/tajmone/hugo-book "Visit the Hugo Book repository on GitHub, maintained by Tristano Ajmone"
+[tajmone/hugo-library]: https://github.com/tajmone/hugo-library "Visit the Hugo Library repository on GitHub, maintained by Tristano Ajmone"
 
 <!-- Hugo editor syntaxes -->
 
@@ -121,6 +130,7 @@ Links to dead websites, via the [Wayback Machine].
 [Hugo Textpad]: http://www.ifarchive.org/if-archive/programming/editors/hugo_textpad.zip "DIRECTL DOWNLOAD LINK, from the IF Archive"
 [Hugo UltraEdit]: http://www.ifarchive.org/if-archive/programming/editors/hugo_wordfile.txt "DIRECTL DOWNLOAD LINK, from the IF Archive"
 [Hugo Vim]: https://bitbucket.org/0branch/hugo-vim/ "Visit the Hugo Vim repository on BitBucket"
+[Sublime Hugo IF]: https://github.com/tajmone/sublime-hugo-if "Visit the Sublime Hugo repository on GitHub"
 
 <!-- editors -->
 
@@ -130,15 +140,17 @@ Links to dead websites, via the [Wayback Machine].
 [Kate]: https://kate-editor.org "Visit the website of Kate Editor"
 [Notepad++]: https://notepad-plus-plus.org "Visit Notepad++ website"
 [Source Edit]: http://www.sourcedit.com/prodinfo.asp?id=1 "Visit Source Edit website"
+[Sublime Text 3]: https://www.sublimetext.com/ "Visit Sublime Text website"
 [Textpad]: https://www.textpad.com/products/textpad/index.html "Visit Textpad website"
 [UltraEdit]: http://www.ultraedit.com "Visit UltraEdit website"
 
 <!-- people -->
 
 [Dannii Willis]: https://github.com/curiousdannii "View Dannii Willis's GitHub profile"
+[Jonathan Blask]: https://bitbucket.org/%7B5a817772-5f60-4e33-bfa3-d0b23a37e9c9%7D/ "View Jonathan Blask's Bitbucket profile"
+[Kent Tessman]: https://github.com/tessman "View Kent Tessman's GitHub profile"
 [Marc Simpson]: https://github.com/0branch "View Marc Simpson's GitHub profile"
 [Nikos Chantziaras]: https://github.com/realnc "View Nikos Chantziaras's GitHub profile"
 [Tristano Ajmone]: https://github.com/tajmone "View Tristano Ajmone's GitHub profile"
-[Jonathan Blask]: https://bitbucket.org/%7B5a817772-5f60-4e33-bfa3-d0b23a37e9c9%7D/ "View Jonathan Blask's Bitbucket profile"
 
 <!-- EOF -->
